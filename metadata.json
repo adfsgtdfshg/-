@@ -1,0 +1,6 @@
+{
+  "name": "أذكار الجنة",
+  "description": "تطبيق أذكار مبتكر يدمج أذكار الصباح والمساء في رحلة روحانية تفاعلية نحو باب الجنة مع مسبحة رقمية متكاملة وقابلة للتخصيص الكامل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

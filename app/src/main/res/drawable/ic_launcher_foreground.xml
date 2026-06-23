@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sacred Portal Mihrab outline representing Azkhar Al-Jannah -->
+    <path
+        android:fillColor="#F0D080"
+        android:pathData="M54,22 C43.5,22 35,30.5 35,41 L35,80 L73,80 L73,41 C73,30.5 64.5,22 54,22 Z M54,26 C62.2,26 69,32.8 69,41 L69,76 L39,76 L39,41 C39,32.8 45.8,26 54,26 Z" />
+    <!-- Crescent Moon inside the Mihrab -->
+    <path
+        android:fillColor="#C9A84C"
+        android:pathData="M54,42 C47.37,42 42,47.37 42,54 C42,60.63 47.37,66 54,66 C60.63,66 66,60.63 66,54 C66,47.37 60.19,43.2 54,42 Z M50.2,46.1 C53.7,46.1 57.1,48.5 58.4,51.8 C55.2,49.2 50.8,49.5 48,52.3 C45.2,55.1 44.9,59.5 47.5,62.7 C44.2,61.4 41.8,58 41.8,54.5 C41.8,49.9 45.6,46.1 50.2,46.1 Z" />
+    <!-- Twinkling stars around the dome and dome crest -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,32 L29.5,33.5 L28,35 L26.5,33.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,32 L81.5,33.5 L80,35 L78.5,33.5 Z" />
+    <path
+        android:fillColor="#F0D080"
+        android:pathData="M54,12 L55,14.5 L57.5,15.5 L55,16.5 L54,19 L53,16.5 L50.5,15.5 L53,14.5 Z" />
+</vector>
